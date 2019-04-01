@@ -1,0 +1,2 @@
+- Clone the repo to `auri\scripts\Maya_Scripts`
+- Or download and extract the zip to `auri\scripts\Maya_Scripts`
